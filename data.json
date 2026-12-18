@@ -247,31 +247,31 @@
     {
       "id": "69eb269ecc9450c6f34f",
       "name": "通过采集美团酒店的数据经验，复制其他平台",
-      "desc": "根据之前采集美团酒店的数据经验，然后采集其他平台的数据",
+      "desc": "2026-12-18｜原任务：从美团酒店试点扩到其他平台。已有六平台逐单采集交付，仍有覆盖、入住月/下单月及证据缺口，不标完成。后续采集覆盖按 OTA Intelligence 管理，财务核验及入库按 HFI 管理；保留此卡和历史阶段，不重复派工。原 4/30 是历史期限。",
       "status": "进行中",
       "priority": "中",
       "progress": 33,
       "deadline": "2026-04-30",
       "is_draft": 0,
       "created": "2026-04-24",
-      "updated": "2026-04-24",
+      "updated": "2026-12-18",
       "stages": [
         {
-          "id": "69eb2a41c55ec90",
+          "id": "6b250ff78494d40",
           "task_id": "69eb269ecc9450c6f34f",
           "name": "AI 采集能够登录的平台-途家、小猪、抖音、",
           "completed": true,
           "sort_order": 0
         },
         {
-          "id": "69eb2a41f79cfa1",
+          "id": "6b250ff717a0291",
           "task_id": "69eb269ecc9450c6f34f",
           "name": "不能登录的平台人工采集给 AI-木鸟",
           "completed": false,
           "sort_order": 1
         },
         {
-          "id": "69eb2a4171e8572",
+          "id": "6b250ff7399bab2",
           "task_id": "69eb269ecc9450c6f34f",
           "name": "整理好之后，测试运行，建立自动化任务",
           "completed": false,
