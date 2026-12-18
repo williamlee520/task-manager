@@ -394,38 +394,38 @@
     {
       "id": "69eb21325e893bae4410",
       "name": "AI客服自动化管理",
-      "desc": "通过本地模型和云端模型部署接入企业微信或者服务号，进行客户日常问答管理",
+      "desc": "原任务：用本地及云端模型接入企业微信或服务号，处理日常问答。2026-12-18 盘点：暂无近期线上验收证据；保留原阶段和 4/30 历史截止日期，不把 75% 当作当前进展。若重启，先核实接入、人工接管和消息漏接情况。",
       "status": "进行中",
       "priority": "高",
       "progress": 75,
       "deadline": "2026-04-30",
       "is_draft": 0,
       "created": "2026-04-24",
-      "updated": "2026-04-24",
+      "updated": "2026-12-18",
       "stages": [
         {
-          "id": "69eb21b6fdc7090",
+          "id": "6b25102613be8d0",
           "task_id": "69eb21325e893bae4410",
           "name": "建立企业微信和服务号",
           "completed": true,
           "sort_order": 0
         },
         {
-          "id": "69eb21b6cd30721",
+          "id": "6b25102642a3b01",
           "task_id": "69eb21325e893bae4410",
           "name": "部署本地模型和申请云端模型",
           "completed": true,
           "sort_order": 1
         },
         {
-          "id": "69eb21b61fda322",
+          "id": "6b251026efa0332",
           "task_id": "69eb21325e893bae4410",
           "name": "接入之后试运行",
           "completed": true,
           "sort_order": 2
         },
         {
-          "id": "69eb21b6a45b843",
+          "id": "6b25102622a8913",
           "task_id": "69eb21325e893bae4410",
           "name": "调教AI客服和优化prompt",
           "completed": false,
