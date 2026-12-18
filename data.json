@@ -317,31 +317,31 @@
     {
       "id": "69eb261f58ee35f7de51",
       "name": "公众号自动推送管理系统",
-      "desc": "AI建立不同的agent来实现公众号自动化运营管理",
+      "desc": "原任务：用不同 AI Agent 实现公众号自动化运营管理。2026-12-18 盘点：未找到近期发布验收或运行记录；保留原阶段和 4/30 历史截止日期，不把 66% 当作当前进展。下次重启前先核实是否已有正式推送及失败告警。",
       "status": "进行中",
       "priority": "中",
       "progress": 66,
       "deadline": "2026-04-30",
       "is_draft": 0,
       "created": "2026-04-24",
-      "updated": "2026-04-24",
+      "updated": "2026-12-18",
       "stages": [
         {
-          "id": "69eb26888317ea0",
+          "id": "6b2510231b11e60",
           "task_id": "69eb261f58ee35f7de51",
           "name": "建立公众号自动化部署的工作流程-初稿",
           "completed": true,
           "sort_order": 0
         },
         {
-          "id": "69eb2688a3a3271",
+          "id": "6b25102335a5611",
           "task_id": "69eb261f58ee35f7de51",
           "name": "测试修改",
           "completed": true,
           "sort_order": 1
         },
         {
-          "id": "69eb26887e29cd2",
+          "id": "6b2510233734ec2",
           "task_id": "69eb261f58ee35f7de51",
           "name": "完善可正常运营",
           "completed": false,
