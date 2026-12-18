@@ -51,45 +51,45 @@
     {
       "id": "6a2ec6d3e1baa3a96029",
       "name": "钱袋子记账软件开发",
-      "desc": "GPT 分析项目-拆解任务-workbuddy 执行-Codex 审核分析-cursor 修复",
+      "desc": "原分工：GPT 拆解、WorkBuddy 开发、Codex 审核、Cursor 修复。\n2026-12-18 更新：已到 Phase 7，Flutter/FastAPI MVP 和 Android Beta 包已有；Studio 源码候选已在 Obsidian 建档。阿里云生产 API 曾经核验正常，旧 Render 内测库未找到可恢复备份；未确认正式发布。开发暂停，待 William 决定重启后再排发布与数据恢复验证。",
       "status": "进行中",
       "priority": "中",
       "progress": 60,
       "deadline": "",
       "is_draft": 0,
       "created": "2026-06-14",
-      "updated": "2026-06-14",
+      "updated": "2026-12-18",
       "stages": [
         {
-          "id": "6a2ef12e2ed2d40",
+          "id": "6b250f8d754ab30",
           "task_id": "6a2ec6d3e1baa3a96029",
           "name": "GPT 项目分析完整报告",
           "completed": true,
           "sort_order": 0
         },
         {
-          "id": "6a2ef12e8309ea1",
+          "id": "6b250f8dc015db1",
           "task_id": "6a2ec6d3e1baa3a96029",
           "name": "workbuddy 产品设计  PRD  数据库  API  Figma",
           "completed": true,
           "sort_order": 1
         },
         {
-          "id": "6a2ef12eb95e382",
+          "id": "6b250f8d97b6b22",
           "task_id": "6a2ec6d3e1baa3a96029",
           "name": "workbuddy 执行 Flutter MVP  FastAPI MVP",
           "completed": true,
           "sort_order": 2
         },
         {
-          "id": "6a2ef12e44ae773",
+          "id": "6b250f8d7463ca3",
           "task_id": "6a2ec6d3e1baa3a96029",
           "name": "Codex 分析审查Architecture Review  Security Review  AI Module Design",
           "completed": false,
           "sort_order": 3
         },
         {
-          "id": "6a2ef12e56a5424",
+          "id": "6b250f8d306f1e4",
           "task_id": "6a2ec6d3e1baa3a96029",
           "name": "按照 Codex 的建议  继续让 WorkBuddy 修改",
           "completed": false,
