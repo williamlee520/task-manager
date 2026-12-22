@@ -148,19 +148,6 @@
       ]
     },
     {
-      "id": "6a310265efb2051b9007",
-      "name": "AI 自动化财务报税",
-      "desc": "",
-      "status": "待办",
-      "priority": "中",
-      "progress": 0,
-      "deadline": "",
-      "is_draft": 1,
-      "created": "2026-06-16",
-      "updated": "2026-06-16",
-      "stages": []
-    },
-    {
       "id": "6a2ec6d3e1baa3a96029",
       "name": "【暂停】钱袋子记账软件开发",
       "desc": "原分工：GPT 拆解、WorkBuddy 开发、Codex 审核、Cursor 修复。\n2026-12-18 更新：已到 Phase 7，Flutter/FastAPI MVP 和 Android Beta 包已有；Studio 源码候选已在 Obsidian 建档。阿里云生产 API 曾经核验正常，旧 Render 内测库未找到可恢复备份；未确认正式发布。开发暂停，待 William 决定重启后再排发布与数据恢复验证。",
