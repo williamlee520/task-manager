@@ -83,28 +83,28 @@
       "updated": "2026-12-24",
       "stages": [
         {
-          "id": "6b2cff81f10d560",
+          "id": "6b2cff83e05ec20",
           "task_id": "6b250faec12bb4223531",
           "name": "正式库建成；已批准的八里店 10–11 月订单批次入结算库",
           "completed": true,
           "sort_order": 0
         },
         {
-          "id": "6b2cff8127e7d71",
+          "id": "6b2cff83fae20b1",
           "task_id": "6b250faec12bb4223531",
           "name": "六平台逐单覆盖复核与 12 月滚动采集（Muse）",
           "completed": false,
           "sort_order": 1
         },
         {
-          "id": "6b2cff8135bfee2",
+          "id": "6b2cff83db346e2",
           "task_id": "6b250faec12bb4223531",
           "name": "平台逐单结算核对及分批报批入库（Dot/Codex）",
           "completed": false,
           "sort_order": 2
         },
         {
-          "id": "6b2cff813c5f0c3",
+          "id": "6b2cff830892543",
           "task_id": "6b250faec12bb4223531",
           "name": "12/29 交年度可核版；1/2 补 12 月尾数",
           "completed": false,
